@@ -1,0 +1,39 @@
+@startuml
+
+left to right direction
+
+actor Admin as A
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Rutas"{
+    usecase "Registrar Ruta" as UC1
+    usecase "Listar Rutas" as UC2
+    usecase "Ver detalles de ruta" as UC3
+    usecase "Modificar Ruta" as UC4
+    usecase "Agregar Paradas a Ruta" as UC5
+    usecase "Remover Paradas de Ruta" as UC6
+    usecase "Definir Tarifa" as UC7
+
+}
+
+A -- UC1
+A -- UC2
+A -- UC3
+A -- UC4
+
+UC1 <.. UC5 : extends
+UC1 <.. UC6 : extends
+UC1 <.. UC7 : extends
+
+UC4 <.. UC5 : extends
+UC4 <.. UC6 : extends
+UC4 <.. UC7 : extends
+
+C -- UC2
+C -- UC3
+
+P -- UC2
+P -- UC3
+
+@enduml

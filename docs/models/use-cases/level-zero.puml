@@ -24,6 +24,7 @@ A -- UC7
 A -- UC8
 
 UC1 -- C
+UC2 -- C
 UC3 -- C
 UC4 -- C
 UC5 -- C
@@ -31,6 +32,7 @@ UC6 -- C
 UC7 -- C
 
 P -- UC1
+P -- UC2
 P -- UC3
 P -- UC4
 P -- UC5
