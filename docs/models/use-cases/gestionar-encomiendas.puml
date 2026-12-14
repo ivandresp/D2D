@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Encomiendas"{
+    usecase "Registrar encomienda" as UC1
+    usecase "Listar mis encomiendas" as UC2
+    usecase "Consultar estado de encomienda" as UC3
+    usecase "Ver solicitudes transporte encomienda" as UC4
+    usecase "Solicitar transporte de encomienda" as UC5
+
+    usecase "Aceptar transporte encomienda" as UC6
+    usecase "Cancelar transporte encomienda" as UC7
+}
+
+P -- UC1
+P -- UC2
+P -- UC3
+P -- UC5
+
+C -- UC4
+
+UC4 <.. UC6 : extends
+UC4 <.. UC7 : extends
+
+@enduml
