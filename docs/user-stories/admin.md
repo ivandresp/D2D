@@ -43,5 +43,10 @@ conflictos de la plataforma.
 
 ### US9 - Registrar rutas
 
-Como **Admin**, quiero poder registrar las rutas disponibles del sistema, para que los 
+Como **Admin**, quiero poder registrar las rutas disponibles del sistema con su tarifa, para que los 
 conductores puedan registrar sus viajes.
+
+### US10 - Ver reportes de incidentes
+
+Como **Admin**, quiero poder ver los reportes de incidentes realizados por conductores, para estar al tanto del
+estado actual de alguna ruta.

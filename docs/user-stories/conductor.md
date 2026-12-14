@@ -56,3 +56,8 @@ tenida en cuenta para mejorar el servicio.
 
 Como **Conductor**, quiero poder reportar algún incidente durante un viaje (`accidentes`, `retenes`, `atentados`,
 etc.), para mantener informados a los demás conductores del estado actual de las rutas.
+
+### US12 - Comentar reportes de incidentes
+
+Como **Conductor**, quiero poder comentar los reportes de incidentes, para mantenerme en contacto con los demás
+conductores y discutir sobre la situación.
