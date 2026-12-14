@@ -1,0 +1,32 @@
+@startuml
+left to right direction
+
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Reservas"{
+    usecase "Solicitar cupos en viaje" as UC1
+    usecase "Registrar equipaje" as UC_eq
+
+    usecase "Ver estado solicitud de cupos" as UC2
+
+    usecase "Ver solicitudes cupos en viaje" as UC3
+    usecase "Aceptar solicitud" as UC_acc
+    usecase "Rechazar solicitud" as UC_rec
+
+    usecase "Ver detalles de solicitud" as UC4
+}
+
+C -- UC3
+C -- UC4
+
+P -- UC1
+P -- UC2
+P -- UC4
+
+UC1 <.. UC_eq : extends
+
+UC3 <.. UC_acc: extends
+UC3 <.. UC_rec: extends
+
+@enduml
