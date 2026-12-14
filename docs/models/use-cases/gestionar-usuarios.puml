@@ -1,0 +1,48 @@
+@startuml
+
+left to right direction
+
+actor Admin as A
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Usuarios"{
+    usecase "Registrar Usuario" as UC1
+    usecase "Listar Usuarios" as UC2
+    usecase "Buscar Usuario" as UC3
+    usecase "Cambiar estado de Usuario" as UC4
+    usecase "Registrar cuenta de Admin" as UC5
+    usecase "Aprobar registro de Conductor" as UC6
+    usecase "Ver perfil de Usuario" as UC7
+    usecase "Modificar Usuario" as UC8
+
+    usecase "Validar existencia Usuario" as UC_val
+    usecase "Actualizar numero de teléfono" as UC_upd1
+    usecase "Bloquear Usuario" as UC_upd2
+    usecase "Suspender Usuario" as UC_upd3
+}
+
+A -- UC2
+A -- UC3
+A -- UC4
+A -- UC5
+A -- UC6
+
+UC3 ..> UC_val : include
+UC4 ..> UC_val : include
+UC4 <.. UC_upd2 : extends
+UC4 <.. UC_upd3 : extends
+
+C -- UC1
+C -- UC7
+C -- UC8
+
+UC7 ..> UC_val : include
+UC8 ..> UC_val : include
+UC8 <.. UC_upd1 : extends
+
+P -- UC1
+P -- UC7
+P -- UC8
+
+@enduml
