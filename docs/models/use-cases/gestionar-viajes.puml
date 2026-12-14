@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Viajes"{
+    usecase "Registrar viaje" as UC1
+    usecase "Ver catalogo de viajes" as UC2
+    usecase "Ver detalles de viaje" as UC3
+    usecase "Modificar viaje" as UC4
+    usecase "Listar mis viajes programados" as UC5
+    usecase "Ver historial de viajes" as UC6
+
+    usecase "Cambiar cantidad de cupos" as UC7
+    usecase "Cambiar horario de salida" as UC8
+
+    usecase "Cambiar estado de viaje" as UC9
+
+    usecase "Marcar como Finalizado" as UC10
+    usecase "Marcar como Cancelado" as UC11
+}
+
+C -- UC1
+C -- UC3
+C -- UC4
+C -- UC5
+C -- UC9
+
+P -- UC2
+P -- UC3
+P -- UC6
+
+UC4 <.. UC7 : extends
+UC4 <.. UC8 : extends
+
+UC9 <.. UC10 : extends
+UC9 <.. UC11 : extends
+
+@enduml
