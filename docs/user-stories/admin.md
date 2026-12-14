@@ -40,3 +40,8 @@ las inconformidades de los usuarios.
 
 Como **Admin**, quiero poder marcar una anomalía como resuelta, para llevar la trazabilidad de resolución de
 conflictos de la plataforma.
+
+### US9 - Registrar rutas
+
+Como **Admin**, quiero poder registrar las rutas disponibles del sistema, para que los 
+conductores puedan registrar sus viajes.
