@@ -19,6 +19,8 @@ package "Gestionar Viajes"{
 
     usecase "Marcar como Finalizado" as UC10
     usecase "Marcar como Cancelado" as UC11
+    usecase "Buscar por ruta" as UC12
+    usecase "Buscar por fecha" as UC13
 }
 
 C -- UC1
@@ -30,6 +32,9 @@ C -- UC9
 P -- UC2
 P -- UC3
 P -- UC6
+
+UC2 <.. UC12 : extends
+UC2 <.. UC13 : extends
 
 UC4 <.. UC7 : extends
 UC4 <.. UC8 : extends

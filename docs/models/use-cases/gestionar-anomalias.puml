@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+
+actor Admin as A
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Anomalías" {
+    usecase "Reportar Anomalía" as UC1
+    usecase "Listar Anomalías" as UC2
+    usecase "Marcar anomalía como resuelta" as UC3
+
+    usecase "Validar existencia anomalía" as UC_val
+    usecase "Validar estado anomalía" as UC_status
+    usecase "Ver detalle de anomalía" as UC_det
+}
+
+A -- UC2
+A -- UC3
+
+C -- UC1
+
+P -- UC1
+
+UC3 ..> UC_val : include
+UC3 ..> UC_status : include
+
+UC2 <.. UC_det : extends
+
+@enduml
