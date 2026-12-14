@@ -1,0 +1,32 @@
+@startuml
+left to right direction
+
+actor Admin as A
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Viajes"{
+    usecase "Reseñar conductor" as UC1
+    usecase "Ver reseñas de conductor" as UC2
+    usecase "Responder reseñas recibidas" as UC3
+    usecase "Modificar reseña" as UC4
+    usecase "Moderar reseñas" as UC5
+
+    usecase "Cambiar valoración" as UC_val
+    usecase "Cambiar comentario" as UC_desc
+}
+
+A -- UC2
+A -- UC5
+
+C -- UC2
+C -- UC3
+
+P -- UC1
+P -- UC2
+P -- UC4
+
+UC4 <.. UC_val : extends
+UC4 <.. UC_desc : extends
+
+@enduml
