@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+
+actor Admin as A
+actor Conductor as C
+actor Pasajero as P
+
+package "Gestionar Reportes de Incidentes"{
+    usecase "Registrar reporte" as UC1
+    usecase "Ver reportes" as UC2
+    usecase "Ver detalles de reporte" as UC3
+    usecase "Comentar reporte" as UC4
+
+    usecase "Ordenar por fecha" as UC_sort
+}
+
+UC2 -- A
+UC3 -- A
+
+C -- UC1
+C -- UC2
+C -- UC3
+C -- UC4
+
+P -- UC2
+P -- UC3
+P -- UC4
+
+UC2 <.. UC_sort : extends
+
+@enduml
